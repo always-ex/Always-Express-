@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allways Express</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-white shadow-md fixed w-full top-0 z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-600">Allways Express</h1>
+      <nav class="hidden md:flex space-x-6">
+        <a href="#inicio" class="hover:text-blue-600">Inicio</a>
+        <a href="#servicios" class="hover:text-blue-600">Servicios</a>
+        <a href="#nosotros" class="hover:text-blue-600">Nosotros</a>
+        <a href="#contacto" class="hover:text-blue-600">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="h-screen bg-cover bg-center flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1400&q=80');">
+    <div class="bg-black bg-opacity-50 p-8 rounded-2xl text-center text-white max-w-xl">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Tu confianza, nuestro destino</h2>
+      <p class="mb-6 text-lg">Delivery, Paquetería y Viajes Personalizados</p>
+      <a href="#contacto" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full shadow-lg">Contáctanos ahora</a>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-16 max-w-6xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-12">Nuestros Servicios</h3>
+    <div class="grid md:grid-cols-3 gap-8 text-center">
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="text-blue-600 text-5xl mb-4">📦</div>
+        <h4 class="text-xl font-semibold mb-2">Delivery Local y Nacional</h4>
+        <p>Entrega rápida y segura a cualquier punto del país.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="text-blue-600 text-5xl mb-4">✈️</div>
+        <h4 class="text-xl font-semibold mb-2">Paquetería Internacional</h4>
+        <p>Conectamos a tus seres queridos con lo que más importa.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="text-blue-600 text-5xl mb-4">🚌</div>
+        <h4 class="text-xl font-semibold mb-2">Viajes Personalizados</h4>
+        <p>Planes de viaje ajustados a tus necesidades y presupuesto.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros" class="bg-blue-50 py-16 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6">¿Quiénes Somos?</h3>
+      <p class="text-lg text-gray-700">
+        En <strong>Allways Express</strong> trabajamos para que tus envíos y viajes lleguen siempre a tiempo. 
+        Somos un equipo confiable que ofrece rapidez, seguridad y atención personalizada en cada servicio.
+      </p>
+      <div class="mt-8 flex justify-center gap-6">
+        <span class="bg-white shadow rounded-lg px-4 py-2">✅ Rapidez</span>
+        <span class="bg-white shadow rounded-lg px-4 py-2">✅ Seguridad</span>
+        <span class="bg-white shadow rounded-lg px-4 py-2">✅ Confianza</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-16 max-w-6xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-12">Contáctanos</h3>
+    <div class="grid md:grid-cols-2 gap-8">
+      <form class="bg-white p-8 shadow rounded-2xl space-y-4">
+        <input type="text" placeholder="Nombre" class="w-full border rounded-lg p-3" required />
+        <input type="email" placeholder="Correo" class="w-full border rounded-lg p-3" required />
+        <textarea placeholder="Mensaje" class="w-full border rounded-lg p-3" rows="4" required></textarea>
+        <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semi
